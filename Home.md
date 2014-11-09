@@ -1,7 +1,5 @@
 # Welcome to PHT documentation
 
-***
-
 ## Requirements
 
 In order to use PHT you need PHP5 (recommanded >= 5.1.2) and cURL extension enabled. If you use old PHP5 (<5.1.2) you need PECL hash >= 1.1
